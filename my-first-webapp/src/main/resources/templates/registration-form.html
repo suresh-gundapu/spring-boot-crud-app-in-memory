@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <title>Registration</title>
+</head>
+<body>
+    <h2>యూజర్ రిజిస్ట్రేషన్</h2>
+    <form th:action="registerAction" th:object="${user}" method="post">
+        <p>యూజర్‌నేమ్: <input type="text" th:field="*{username}" /></p>
+        <p>ఈమెయిల్: <input type="email" th:field="*{email}" /></p>
+        <p><input type="submit" value="రిజిస్టర్" /></p>
+    </form>
+</body>
+</html>
